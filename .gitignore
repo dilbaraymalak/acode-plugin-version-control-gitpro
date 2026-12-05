@@ -5,6 +5,7 @@
 
 /dist/main.js
 /dist/main.css
+/web/dist/
 yarn.lock
 plugin.zip
 pnpm-lock.yaml
