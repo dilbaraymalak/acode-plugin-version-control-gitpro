@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitPro — Source Control in the browser</title>
+    <link rel="stylesheet" href="/harness.css" />
+    <link rel="stylesheet" href="/main.css" />
+    <style id="acode-icons"></style>
+  </head>
+  <body>
+    <div id="app">
+      <nav id="activitybar" aria-label="Activity bar">
+        <button class="activity-item" title="Explorer" type="button" aria-label="Explorer">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h5l2 2h8A1.5 1.5 0 0 1 21 7.5v11A1.5 1.5 0 0 1 19.5 20h-15A1.5 1.5 0 0 1 3 18.5z" fill="none" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+        </button>
+        <button class="activity-item active" title="Source Control" type="button" aria-label="Source Control">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <circle cx="7" cy="5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <circle cx="7" cy="19" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <circle cx="17" cy="9" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <path d="M7 7.2v9.6M9.2 9h3.3a2.3 2.3 0 0 0 2.3-2.3" fill="none" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+        </button>
+        <button class="activity-item" title="Search" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <path d="m15 15 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+
+      <section id="sidebar" aria-label="Source Control">
+        <div id="sidebar-content"></div>
+      </section>
+
+      <main id="editor">
+        <div id="editor-topbar">
+          <div id="editor-tabs"></div>
+          <div id="editor-subtext"></div>
+          <button id="refresh-repo" type="button" title="Refresh repository">⟳</button>
+        </div>
+        <div id="editor-body">
+          <div id="editor-welcome"></div>
+        </div>
+      </main>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root"></div>
+    <div id="files-stub" hidden></div>
+
+    <script src="/harness.js"></script>
+    <script src="/plugin.js"></script>
+    <script>
+      window.__gitproBoot && window.__gitproBoot();
+    </script>
+  </body>
+</html>

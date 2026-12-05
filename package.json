@@ -24,7 +24,9 @@
   "scripts": {
     "dev": "node esbuild.config.mjs --serve",
     "build": "tsc --noEmit && node esbuild.config.mjs",
-    "clean": "node scripts/clean.js"
+    "clean": "node scripts/clean.js",
+    "web": "node web/dev.mjs",
+    "web:build": "node web/build.mjs"
   },
   "browserslist": [
     "> 0.25%, not dead"
